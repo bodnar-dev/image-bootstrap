@@ -9,7 +9,7 @@ requests==2.32.4
 
 # Indirect
 attrs==25.3.0
-certifi==2025.4.26
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2025.4.26/af11c507-aa89-473b-bb73-3bb6829ccf39/82a735a4-1ced-472f-bfd2-f7967116d6d8/certifi-2025.4.26-py3-none-any.whl#sha256=66f63d59852ffe7d76b37a90b2b86c0f29f245cb3fe867f86cde58c6d156d41c
 charset-normalizer==3.4.2
 exceptiongroup==1.3.0
 idna==3.10
